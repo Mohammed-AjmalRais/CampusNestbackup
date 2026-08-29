@@ -56,13 +56,18 @@ Provide smooth transitions when navigating between different client-side routing
 ## 4. Theme Color Palette Expansion
 
 ### Theme Context
-The brand theme is warm, natural, and editorial (evoking trust and comfort). We expanded the color palette by introducing custom theme accents that mesh with the base warm sand-cream values (`pearl`, `ivory`, `cream`, `beige`) and corporate navy (`midnight`).
+The brand theme is warm, natural, and editorial. We did a major overhaul of the color palette, moving from high-saturation yellow-cream and navy blue to a sophisticated, modern **Soft Linen, Deep Forest Evergreen, and Terracotta Clay** aesthetic.
 
-### Brand Palette Additions
-* **`rust` (`#B85042`)**: Teracotta orange accent. Used to highlight price tags and active gallery item outlines.
-* **`sage` (`#3E6953`)**: Muted sage/olive green. Used to indicate verification, checks, security, and proximity. Replaces standard harsh neon greens.
-* **`gold` (`#D9A05B`)**: Warm gold. Used for review stars, ratings, and feedback states.
-* **`sand-dark` (`#E6CCB2`)**: Deeper sandy border/divider shade for subtle active states.
+### Brand Palette Variables
+* **`pearl` / `background` (`#F7F4EF`)**: A clean, soft off-white linen background instead of the previous saturated yellow-cream.
+* **`midnight` / `foreground` (`#142F25`)**: A deep, luxurious forest green-black that replaces the corporate navy blue, providing an organic, cozy, and trustworthy premium tone.
+* **`ivory` (`#FBFBFA`)**: A clean, bright alabaster off-white for card containers to stand out from the linen background.
+* **`cream` (`#EFECE6`)**: A refined sand-alabaster shade for scrolled headers and panels.
+* **`beige` (`#E6DFD3`)**: A soft muted sand border and divider color.
+* **`rust` (`#C05C46`)**: A rich terracotta clay accent for highlights, pricing, and primary hover elements.
+* **`sage` (`#2D5A46`)**: A deep forest sage green for verification and safety badges.
+* **`gold` (`#D4A373`)**: A warm honey gold for ratings, reviews, and star fills.
+* **`sand-dark` (`#D3C9B8`)**: A medium sandy-tan shade for borders and active hover rings.
 
 ### Component Styling Updates
 * **Trust Cards** (`src/app/page.tsx`): Color-coded top borders and hover states based on card purpose:
