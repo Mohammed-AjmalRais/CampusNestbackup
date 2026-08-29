@@ -539,15 +539,32 @@ export default function Home() {
                       </p>
 
                       {/* Amenities */}
-                      <div className="flex flex-wrap gap-1 pt-2">
-                        {pg.amenities.split(",").slice(0, 3).map((amenity, idx) => (
-                          <span 
-                            key={idx} 
-                            className="text-[10px] font-semibold bg-beige/25 text-midnight/80 px-2 py-0.5 rounded"
-                          >
-                            {amenity.trim()}
-                          </span>
-                        ))}
+                      <div className="flex flex-wrap gap-1.5 pt-2">
+                        {pg.amenities.split(",").slice(0, 3).map((amenity, idx) => {
+                          const name = amenity.trim();
+                          let colorClasses = "bg-beige/25 text-midnight/80 border-beige/30";
+                          
+                          if (/wifi|internet/i.test(name)) {
+                            colorClasses = "bg-indigo/5 text-indigo border-indigo/15";
+                          } else if (/meals|food|mess/i.test(name)) {
+                            colorClasses = "bg-rust/5 text-rust border-rust/15";
+                          } else if (/ac|air conditioning/i.test(name)) {
+                            colorClasses = "bg-teal/5 text-teal border-teal/15";
+                          } else if (/laundry|washing/i.test(name)) {
+                            colorClasses = "bg-gold/5 text-gold border-gold/15";
+                          } else if (/security|cctv|warden/i.test(name)) {
+                            colorClasses = "bg-sage/5 text-sage border-sage/15";
+                          }
+
+                          return (
+                            <span 
+                              key={idx} 
+                              className={`text-[9px] font-bold px-2.5 py-0.5 rounded border ${colorClasses}`}
+                            >
+                              {name}
+                            </span>
+                          );
+                        })}
                       </div>
                     </div>
 

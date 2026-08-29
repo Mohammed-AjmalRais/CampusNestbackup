@@ -13,6 +13,9 @@
   --sage: #3E6953;
   --gold: #D9A05B;
   --sand-dark: #E6CCB2;
+  --indigo: #4A60D4;
+  --rose: #C85C6A;
+  --teal: #2E8B83;
 }
 
 @theme inline {
@@ -28,6 +31,9 @@
   --color-sage: var(--sage);
   --color-gold: var(--gold);
   --color-sand-dark: var(--sand-dark);
+  --color-indigo: var(--indigo);
+  --color-rose: var(--rose);
+  --color-teal: var(--teal);
   --font-sans: var(--font-plus-jakarta-sans), sans-serif;
   --font-display: var(--font-allura), cursive;
   --font-accent: var(--font-allura), cursive;
@@ -114,18 +120,20 @@ body {
 }
 
 @keyframes pageFadeIn {
-  from {
+  0% {
     opacity: 0;
-    transform: translateY(12px);
+    transform: scale(0.995) translateY(8px);
+    filter: blur(4px);
   }
-  to {
+  100% {
     opacity: 1;
-    transform: translateY(0);
+    transform: scale(1) translateY(0);
+    filter: blur(0);
   }
 }
 
 .animate-page-fade {
-  animation: pageFadeIn 0.4s cubic-bezier(0.215, 0.61, 0.355, 1) forwards;
+  animation: pageFadeIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 

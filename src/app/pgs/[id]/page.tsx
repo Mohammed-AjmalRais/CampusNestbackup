@@ -425,14 +425,31 @@ export default function PGDetails({
           <div className="space-y-3 border-t border-beige/25 pt-6">
             <h3 className="font-bold text-midnight text-xs uppercase tracking-wider">Amenities Included:</h3>
             <div className="flex flex-wrap gap-2">
-              {pg.amenities.split(",").map((amenity, idx) => (
-                <span
-                  key={idx}
-                  className="bg-beige/20 text-midnight font-semibold text-xs px-3.5 py-1.5 rounded-lg border border-beige/35"
-                >
-                  ✓ {amenity.trim()}
-                </span>
-              ))}
+              {pg.amenities.split(",").map((amenity, idx) => {
+                const name = amenity.trim();
+                let colorClasses = "bg-beige/25 text-midnight/80 border-beige/30";
+                
+                if (/wifi|internet/i.test(name)) {
+                  colorClasses = "bg-indigo/5 text-indigo border-indigo/15";
+                } else if (/meals|food|mess/i.test(name)) {
+                  colorClasses = "bg-rust/5 text-rust border-rust/15";
+                } else if (/ac|air conditioning/i.test(name)) {
+                  colorClasses = "bg-teal/5 text-teal border-teal/15";
+                } else if (/laundry|washing/i.test(name)) {
+                  colorClasses = "bg-gold/5 text-gold border-gold/15";
+                } else if (/security|cctv|warden/i.test(name)) {
+                  colorClasses = "bg-sage/5 text-sage border-sage/15";
+                }
+
+                return (
+                  <span
+                    key={idx}
+                    className={`font-semibold text-xs px-3.5 py-1.5 rounded-lg border ${colorClasses}`}
+                  >
+                    ✓ {name}
+                  </span>
+                );
+              })}
             </div>
           </div>
         </div>
@@ -483,9 +500,22 @@ export default function PGDetails({
                         <h3 className="font-bold text-midnight text-lg">
                           {room.sharingType} Sharing
                         </h3>
-                        <span className="inline-block text-[10px] font-extrabold uppercase tracking-wide bg-beige/35 text-midnight/80 px-2 py-0.5 rounded-full mt-1 border border-beige/30">
-                          {room.genderPreference} Preference
-                        </span>
+                        {(() => {
+                          const pref = room.genderPreference;
+                          let genderColor = "bg-beige/35 text-midnight/80 border-beige/30";
+                          if (/girls/i.test(pref)) {
+                            genderColor = "bg-rose/10 text-rose border-rose/20";
+                          } else if (/boys/i.test(pref)) {
+                            genderColor = "bg-indigo/10 text-indigo border-indigo/20";
+                          } else if (/co-ed|any/i.test(pref)) {
+                            genderColor = "bg-gold/10 text-gold border-gold/20";
+                          }
+                          return (
+                            <span className={`inline-block text-[10px] font-extrabold uppercase tracking-wide px-2.5 py-0.5 rounded-full mt-1 border ${genderColor}`}>
+                              {pref} Preference
+                            </span>
+                          );
+                        })()}
                       </div>
                       <div className="text-right">
                         <span className="text-[9px] text-midnight/55 uppercase font-bold tracking-wider block">Rent</span>
