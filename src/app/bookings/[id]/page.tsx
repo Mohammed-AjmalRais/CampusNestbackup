@@ -183,7 +183,7 @@ function BookingTrackingContent({ id }: { id: string }) {
             </span>
           )}
           {isPaymentSubmitted && (
-            <span className="bg-yellow-50 text-yellow-800 border border-yellow-250 text-xs font-bold px-3.5 py-1.5 rounded-full animate-pulse uppercase tracking-wider">
+            <span className="bg-gold/10 text-gold border border-gold/20 text-xs font-bold px-3.5 py-1.5 rounded-full animate-pulse uppercase tracking-wider">
               Awaiting Verification
             </span>
           )}
@@ -193,8 +193,8 @@ function BookingTrackingContent({ id }: { id: string }) {
             </span>
           )}
           {isApproved && (
-            <span className="bg-white text-midnight border border-beige/40 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider flex items-center gap-1.5 shadow-xs">
-              <Check className="w-3.5 h-3.5 text-midnight" />
+            <span className="bg-sage/10 text-sage border border-sage/20 text-xs font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider flex items-center gap-1.5 shadow-xs">
+              <Check className="w-3.5 h-3.5 text-sage" />
               <span>Confirmed</span>
             </span>
           )}
@@ -220,10 +220,10 @@ function BookingTrackingContent({ id }: { id: string }) {
           <div className="flex items-center gap-3 relative z-10">
             <div
               className={`h-8 w-8 rounded-full flex items-center justify-center font-bold text-xs ${
-                isPendingPayment ? "bg-midnight text-pearl animate-pulse" : "bg-midnight text-pearl"
+                isPendingPayment ? "bg-midnight text-pearl animate-pulse" : "bg-sage text-pearl"
               }`}
             >
-              01
+              {isPendingPayment ? "01" : <Check className="w-4 h-4 stroke-[3px]" />}
             </div>
             <div>
               <p className="text-xs font-bold text-midnight uppercase tracking-wider">
@@ -242,7 +242,7 @@ function BookingTrackingContent({ id }: { id: string }) {
             <div
               className={`h-8 w-8 rounded-full flex items-center justify-center font-bold text-xs ${
                 isApproved || isNoShow
-                  ? "bg-midnight text-pearl"
+                  ? "bg-sage text-pearl"
                   : isRejected
                   ? "bg-red-700 text-white"
                   : isPendingPayment
@@ -250,7 +250,7 @@ function BookingTrackingContent({ id }: { id: string }) {
                   : "bg-midnight text-pearl animate-pulse"
               }`}
             >
-              02
+              {isApproved || isNoShow ? <Check className="w-4 h-4 stroke-[3px]" /> : "02"}
             </div>
             <div>
               <p className="text-xs font-bold text-midnight uppercase tracking-wider">
@@ -271,13 +271,13 @@ function BookingTrackingContent({ id }: { id: string }) {
             <div
               className={`h-8 w-8 rounded-full flex items-center justify-center font-bold text-xs ${
                 isApproved
-                  ? "bg-midnight text-pearl"
+                  ? "bg-sage text-pearl"
                   : isRejected
                   ? "bg-red-700 text-white"
                   : "bg-beige/30 text-midnight/40 border border-beige/20"
               }`}
             >
-              03
+              {isApproved ? <Check className="w-4 h-4 stroke-[3px]" /> : "03"}
             </div>
             <div>
               <p className="text-xs font-bold text-midnight uppercase tracking-wider">

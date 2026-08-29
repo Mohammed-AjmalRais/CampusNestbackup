@@ -79,10 +79,12 @@ The brand theme is warm, natural, and editorial (evoking trust and comfort). We 
   * Star rating badges: Outlined with `bg-gold/[0.06] border-gold/25` and colored list review stars to `text-gold`.
   * Photo thumbnails: Active image wrapper outline modified to `border-rust ring-2 ring-rust/5`.
 * **Affected Files**:
-  * [`src/app/globals.css`](file:///d:/Perosnal%20Project/campusNest-backup(outer)/campusNest-backup/src/app/globals.css) (Registered `--rust`, `--sage`, `--gold`, and `--sand-dark` variables in `:root` and mapped them under `@theme inline`).
-  * [`src/app/page.tsx`](file:///d:/Perosnal%20Project/campusNest-backup(outer)/campusNest-backup/src/app/page.tsx) (Applied trust card highlights and listing grid color updates).
-  * [`src/app/search/page.tsx`](file:///d:/Perosnal%20Project/campusNest-backup(outer)/campusNest-backup/src/app/search/page.tsx) (Aligned grid card components with sage green and rust accents).
-  * [`src/app/pgs/[id]/page.tsx`](file:///d:/Perosnal%20Project/campusNest-backup(outer)/campusNest-backup/src/app/pgs/[id]/page.tsx) (Updated header detail badges and review stars to gold).
+  * [`src/app/globals.css`](file:///d:/Perosnal%20Project/campusNest-backup(outer)/campusNest-backup/src/app/globals.css) (Registered `--rust`, `--sage`, `--gold`, `--sand-dark`, `--indigo`, `--rose`, and `--teal` variables in `:root` and mapped them under `@theme inline`).
+  * [`src/app/page.tsx`](file:///d:/Perosnal%20Project/campusNest-backup(outer)/campusNest-backup/src/app/page.tsx) (Applied trust card highlights and dynamic context-sensitive color coding for amenity tags).
+  * [`src/app/search/page.tsx`](file:///d:/Perosnal%20Project/campusNest-backup(outer)/campusNest-backup/src/app/search/page.tsx) (Aligned grid card components with sage green, rust, and dynamic amenity color codes).
+  * [`src/app/pgs/[id]/page.tsx`](file:///d:/Perosnal%20Project/campusNest-backup(outer)/campusNest-backup/src/app/pgs/[id]/page.tsx) (Updated header detail badges, review stars, dynamic amenity color codes, and room gender preference colors).
+  * [`src/app/checkout/page.tsx`](file:///d:/Perosnal%20Project/campusNest-backup(outer)/campusNest-backup/src/app/checkout/page.tsx) (Styled CheckCircle2 success check in sage and highlighted UTR reference warnings in rust).
+  * [`src/app/bookings/[id]/page.tsx`](file:///d:/Perosnal%20Project/campusNest-backup(outer)/campusNest-backup/src/app/bookings/[id]/page.tsx) (Styled confirmed status indicators in sage, awaiting verifications in gold, and optimized progress stepper states with completion checkmarks).
 
 ---
 
