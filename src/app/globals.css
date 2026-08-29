@@ -1,18 +1,18 @@
 @import "tailwindcss";
 
 :root {
-  --background: #F7F4EF;
-  --foreground: #142F25;
-  --pearl: #F7F4EF;
-  --midnight: #142F25;
-  --midnight-light: #1D4234;
-  --ivory: #FBFBFA;
-  --cream: #EFECE6;
-  --beige: #E6DFD3;
-  --rust: #C05C46;
-  --sage: #2D5A46;
-  --gold: #D4A373;
-  --sand-dark: #D3C9B8;
+  --background: #FFF7E6;
+  --foreground: #102E4A;
+  --pearl: #FFF7E6;
+  --midnight: #102E4A;
+  --midnight-light: #1A3F5F;
+  --ivory: #FDF9F0;
+  --cream: #FAF3E0;
+  --beige: #F5EBE0;
+  --rust: #B85042;
+  --sage: #3E6953;
+  --gold: #D9A05B;
+  --sand-dark: #E6CCB2;
 }
 
 @theme inline {
@@ -44,7 +44,7 @@ body {
   backdrop-filter: blur(18px) saturate(130%);
   -webkit-backdrop-filter: blur(18px) saturate(130%);
   border: 1px solid rgba(255, 255, 255, 0.35);
-  box-shadow: 0 8px 32px rgba(20, 47, 37, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.20);
+  box-shadow: 0 8px 32px rgba(16, 46, 74, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.20);
 }
 
 .glass-search {
@@ -52,7 +52,7 @@ body {
   backdrop-filter: blur(28px) saturate(135%);
   -webkit-backdrop-filter: blur(28px) saturate(135%);
   border: 1px solid rgba(255, 255, 255, 0.50);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 10px 40px rgba(20, 47, 37, 0.15);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 10px 40px rgba(16, 46, 74, 0.15);
 }
 
 .glass-chip {
@@ -60,7 +60,7 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.20);
   backdrop-filter: blur(8px) saturate(110%);
   -webkit-backdrop-filter: blur(8px) saturate(110%);
-  box-shadow: 0 2px 10px rgba(20, 47, 37, 0.03);
+  box-shadow: 0 2px 10px rgba(16, 46, 74, 0.03);
 }
 
 .hero-section-pad {
